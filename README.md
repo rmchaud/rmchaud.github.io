@@ -1,6 +1,6 @@
 # Stories of Design
 
-The portfolio of Riya Chaudhari, a Human Centered Design & Engineering master's student at the University of Washington. It brings together research, design, data, and digital fabrication projects as stories, each with its context, process, and what I learned.
+My portfolio! Hi, I'm Riya Chaudhari, a Human Centered Design & Engineering master's student at the University of Washington. It brings together research, design, data, and digital fabrication projects as stories, each with its context, process, and what I learned.
 
 **Live site:** https://rmchaud.github.io
 
